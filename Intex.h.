@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Restaurante Bar El Cazador · Bargas, Toledo</title>
+<meta name="description" content="Cocina casera, hamburguesas y terrazas cubiertas en Bargas (Toledo). Reserva tu mesa online.">
+<style>
+:root{--wood:#1d1611;--bark:#2a2019;--forest:#2f4a3a;--moss:#8fa58a;--copper:#c08440;--bone:#ece4d3;--mute:#b5aa96;
+--serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--wood);color:var(--bone);font:18px/1.65 var(--serif);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1.2rem;background:rgba(29,22,17,.94);border-bottom:1px solid #4a3a2c}
+header b{font-size:1.15rem;letter-spacing:.02em}
+nav{display:flex;gap:1.2rem;font-size:.95rem}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--bone)}
+.btn{display:inline-block;background:var(--copper);color:#1d1611;font:700 1rem var(--serif);padding:.7rem 1.4rem;border:0;border-radius:2px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#d4964f}
+.hero{min-height:82vh;display:grid;align-content:center;padding:4rem 1.4rem;background:
+ repeating-linear-gradient(100deg,transparent 0 46px,rgba(0,0,0,.18) 46px 48px),linear-gradient(180deg,#26382d,#1d1611 92%)}
+.hero h1{font-size:clamp(3rem,13vw,8rem);line-height:.95;font-weight:400;font-style:italic;max-width:11ch}
+.hero p{max-width:34rem;margin:1.4rem 0 2rem;color:var(--mute);font-size:1.15rem}
+.hero .acts{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.hero .acts a.l{color:var(--bone)}
+section{padding:4.5rem 1.4rem;max-width:62rem;margin:auto}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:400;margin-bottom:1.6rem}
+.ph{display:grid;place-items:center;min-height:200px;background:repeating-linear-gradient(135deg,var(--bark) 0 14px,#33271e 14px 28px);border:1px dashed #6b5642;color:var(--mute);font-size:.9rem;text-align:center;padding:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.esp p{margin-top:.6rem;color:var(--mute);font-size:.98rem}
+.band{background:var(--forest);max-width:none}
+.band>div{max-width:62rem;margin:auto}
+.carta{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2.2rem}
+.carta h3{font-size:1.25rem;color:var(--copper);margin-bottom:.8rem;font-weight:400;border-bottom:1px solid #4d6a58;padding-bottom:.4rem}
+.carta li{list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.3rem 0;font-size:1rem}
+.carta li span:last-child{color:var(--mute);white-space:nowrap}
+.rev{border-left:3px solid var(--copper);padding-left:1.1rem}
+.rev p{font-style:italic}
+.rev small{color:var(--mute);display:block;margin-top:.5rem}
+form{display:grid;gap:1rem;max-width:36rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:grid;gap:.3rem;font-size:.95rem;color:var(--mute)}
+input,select,textarea{font:1rem var(--serif);padding:.7rem;background:var(--bark);color:var(--bone);border:1px solid #6b5642;border-radius:2px;width:100%}
+.chk{display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem}
+.chk input{width:auto;margin-top:.3rem}
+#ok{display:none;padding:1rem;border:1px solid var(--moss);color:var(--moss)}
+footer{padding:2.5rem 1.4rem;border-top:1px solid #4a3a2c;color:var(--mute);font-size:.9rem;text-align:center}
+.mini{color:var(--mute);font-size:.88rem;margin-top:1rem}
+@media(max-width:640px){nav{display:none}.row{grid-template-columns:1fr}section{padding:3.2rem 1.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <b>El Cazador</b>
+  <nav aria-label="Principal">
+    <a href="#carta">Carta</a><a href="#espacios">Espacios</a><a href="#resenas">Opiniones</a><a href="#contacto">Dónde estamos</a>
+  </nav>
+  <a class="btn" href="#reservar">Reservar mesa</a>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Bar El Cazador</h1>
+  <p>Cocina casera, hamburguesas a nuestra manera y dos terrazas cubiertas, en Bargas. [LEMA DEL LOCAL]</p>
+  <div class="acts">
+    <a class="btn" href="#reservar">Reservar mesa</a>
+    <a class="l" href="#carta">Ver la carta</a>
+  </div>
+</div>
+
+<section id="espacios">
+  <h2>Un local para cada plan</h2>
+  <div class="grid esp">
+    <div><div class="ph">Foto: comedor</div><p>Comedor amplio para comidas y cenas en familia o con amigos.</p></div>
+    <div><div class="ph">Foto: barra</div><p>Barra larga para el aperitivo y la caña de después.</p></div>
+    <div><div class="ph">Foto: terrazas</div><p>Dos terrazas cubiertas: una para fumadores y otra sin humo.</p></div>
+  </div>
+</section>
+
+<section class="band" id="carta">
+  <div>
+    <h2>La carta</h2>
+    <div class="carta">
+      <div><h3>Hamburguesas</h3><ul>
+        <li><span>[Nombre de hamburguesa]</span><span>0,00 €</span></li>
+        <li><span>[Nombre de hamburguesa]</span><span>0,00 €</span></li>
+        <li><span>[Nombre de hamburguesa]</span><span>0,00 €</span></li></ul></div>
+      <div><h3>Raciones y tapas</h3><ul>
+        <li><span>[Plato]</span><span>0,00 €</span></li>
+        <li><span>[Plato]</span><span>0,00 €</span></li>
+        <li><span>[Plato]</span><span>0,00 €</span></li></ul></div>
+      <div><h3>Platos caseros</h3><ul>
+        <li><span>[Plato]</span><span>0,00 €</span></li>
+        <li><span>[Plato]</span><span>0,00 €</span></li>
+        <li><span>[Plato]</span><span>0,00 €</span></li></ul></div>
+    </div>
+    <p class="mini">Si tienes alguna alergia o intolerancia, díselo al camarero antes de pedir.</p>
+  </div>
+</section>
+
+<section id="resenas">
+  <h2>Lo que dicen de nosotros</h2>
+  <div class="grid">
+    <div class="rev"><p>“[Reseña real copiada de Google]”</p><small>[Nombre] · Google</small></div>
+    <div class="rev"><p>“[Reseña real copiada de Google]”</p><small>[Nombre] · Google</small></div>
+    <div class="rev"><p>“[Reseña real copiada de Google]”</p><small>[Nombre] · Google</small></div>
+  </div>
+</section>
+
+<section id="reservar">
+  <h2>Reserva tu mesa</h2>
+  <form id="f">
+    <label>Nombre<input name="nombre" required autocomplete="name"></label>
+    <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
+    <div class="row">
+      <label>Fecha<input name="fecha" id="fecha" type="date" required></label>
+      <label>Hora<input name="hora" type="time" required></label>
+    </div>
+    <div class="row">
+      <label>Personas<input name="personas" type="number" min="1" max="20" value="2" required></label>
+      <label>Zona
+        <select name="zona"><option>Comedor</option><option>Terraza fumadores</option><option>Terraza no fumadores</option><option>Barra</option></select>
+      </label>
+    </div>
+    <label>Comentarios o alergias<textarea name="notas" rows="3"></textarea></label>
+    <label class="chk"><input type="checkbox" required> Acepto la política de privacidad.</label>
+    <button class="btn" type="submit">Enviar solicitud de reserva</button>
+    <p id="ok" role="status">Solicitud preparada. Confirma el envío desde tu aplicación de correo.</p>
+  </form>
+</section>
+
+<section id="contacto">
+  <h2>Dónde estamos</h2>
+  <p>[DIRECCIÓN], Bargas (Toledo)</p>
+  <p>Horario: [HORARIO]</p>
+  <p style="margin-top:1.2rem"><a class="btn" id="maps" target="_blank" rel="noopener" href="#">Abrir en Google Maps</a></p>
+</section>
+</main>
+
+<footer>
+  © Restaurante Bar El Cazador · Bargas (Toledo) · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a>
+</footer>
+
+<script>
+// Rellena estos dos datos antes de publicar
+var DIRECCION = "Bar El Cazador, Bargas, Toledo";
+var EMAIL = "[EMAIL DEL BAR]";
+
+document.getElementById("maps").href =
+  "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(DIRECCION);
+document.getElementById("fecha").min = new Date().toISOString().slice(0, 10);
+
+document.getElementById("f").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var d = new FormData(e.target);
+  var cuerpo = "Nombre: " + d.get("nombre") + "\nEmail: " + d.get("email") +
+    "\nFecha: " + d.get("fecha") + "\nHora: " + d.get("hora") +
+    "\nPersonas: " + d.get("personas") + "\nZona: " + d.get("zona") +
+    "\nNotas: " + d.get("notas");
+  window.location.href = "mailto:" + EMAIL + "?subject=" +
+    encodeURIComponent("Reserva de mesa") + "&body=" + encodeURIComponent(cuerpo);
+  document.getElementById("ok").style.display = "block";
+});
+</script>
+</body>
+</html>
